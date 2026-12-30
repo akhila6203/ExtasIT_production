@@ -24,9 +24,9 @@ const companyDetails = {
   address: "Sai Paradise, Pragathi Nagar, Hyderabad 500090",
   // email: "extasit01@gmail.com",
    email: "hello@extasit.com",
-  phone: "9441616455",
-  phoneLink: "9441616455",
-  whatsapp: "9441616455",
+  phone: "7981374874",
+  phoneLink: "7981374874",
+  whatsapp: "7981374874",
 };
 
 //        <a class="brand brand-header" href="index.html" aria-label="ExtasIT home">
